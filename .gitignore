@@ -1,0 +1,16 @@
+# Ignore Virtual Env
+.venv/
+venv/
+env/
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
+
+# Ignore Data (We generate it, don't commit it)
+data/processed/*.csv
+data/raw/*.csv
+artifacts/
+
+# OS junk
+.DS_Store
